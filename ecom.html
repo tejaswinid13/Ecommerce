@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeoShop E-Commerce</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b,#020617);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+backdrop-filter:blur(10px);
+position:sticky;
+top:0;
+z-index:100;
+background:rgba(0,0,0,0.3);
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.cart{
+background:#2563eb;
+padding:12px 20px;
+border-radius:10px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content span{
+background:linear-gradient(45deg,#00f5ff,#ff00ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero-content p{
+font-size:20px;
+color:#cbd5e1;
+margin-bottom:25px;
+}
+
+.btn{
+padding:15px 35px;
+background:linear-gradient(45deg,#3b82f6,#8b5cf6);
+border:none;
+color:white;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+}
+
+.products{
+padding:80px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+padding:20px;
+backdrop-filter:blur(15px);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.card h3{
+margin-top:15px;
+}
+
+.price{
+color:#22c55e;
+font-size:22px;
+font-weight:bold;
+margin:10px 0;
+}
+
+.card button{
+width:100%;
+padding:12px;
+background:linear-gradient(45deg,#06b6d4,#8b5cf6);
+border:none;
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:80px 8%;
+}
+
+.stat{
+background:rgba(255,255,255,0.08);
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.stat h2{
+font-size:40px;
+color:#00f5ff;
+}
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:50px;
+background:#020617;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">NeoShop</div>
+<div class="cart">🛒 Cart: <span id="cart">0</span></div>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Future of <span>Online Shopping</span></h1>
+<p>Beautiful, Fast and Interactive E-Commerce Experience</p>
+<button class="btn">Explore Now</button>
+</div>
+</section>
+
+<section class="products">
+
+<h2 class="title">Featured Products</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<h3>Premium Shoes</h3>
+<p class="price">₹2,999</p>
+<button onclick="addCart()">Add To Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+<h3>Smart Watch</h3>
+<p class="price">₹4,999</p>
+<button onclick="addCart()">Add To Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e">
+<h3>Wireless Headphones</h3>
+<p class="price">₹1,999</p>
+<button onclick="addCart()">Add To Cart</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+<h3>Smart Phone</h3>
+<p class="price">₹19,999</p>
+<button onclick="addCart()">Add To Cart</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Products</p>
+</div>
+
+<div class="stat">
+<h2>1000+</h2>
+<p>Customers</p>
+</div>
+
+<div class="stat">
+<h2>4.9★</h2>
+<p>Ratings</p>
+</div>
+
+</section>
+
+<footer>
+<h3>NeoShop E-Commerce Website</h3>
+<p>Designed with HTML, CSS & JavaScript</p>
+</footer>
+
+<script>
+
+let count = 0;
+
+function addCart(){
+count++;
+document.getElementById("cart").innerText = count;
+alert("Product Added To Cart 🛒");
+}
+
+</script>
+
+</body>
+</html>
